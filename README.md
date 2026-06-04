@@ -77,7 +77,7 @@
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. [Logisim-evolution v3.9.0](https://github.com/logisim-evolution/logisim-evolution/releases)을 다운로드합니다.
 2. `10_hamster_game.circ` 파일을 Logisim-evolution으로 엽니다.
