@@ -1,7 +1,8 @@
 # 🐹 10 HAMSTER GAME 🐹
 **Select two hamsters whose numbers sum to 10!**
 
-[![Demo Video](https://img.shields.io/badge/▶_Demo_Video-YouTube-red?style=for-the-badge)](https://youtu.be/2CZJEuAVNBw)
+[![Demo Video](https://img.youtube.com/vi/2CZJEuAVNBw/maxresdefault.jpg)](https://youtu.be/2CZJEuAVNBw)
+[![Demo Video](https://img.shields.io/badge/▶_Demo_Video-YouTube-ffb6c1?style=for-the-badge&labelColor=ffb6c1)](https://youtu.be/2CZJEuAVNBw)
 
 ---
 
